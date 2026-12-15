@@ -1,6 +1,6 @@
 # Backpropagation med ReLU: regneeksempel
 
-Kilde: [Back Propagation with ReLU](https://docs.google.com/document/d/1-Km5KaZ4prJNwC7vgh1JipKX84E1YL-sCf4OkVJATgw/edit)
+> Konverteret fra Google Docs ("Back Propagation with ReLU"). Netværksdiagrammet er ikke med. Original: [Google Docs](https://docs.google.com/document/d/1-Km5KaZ4prJNwC7vgh1JipKX84E1YL-sCf4OkVJATgw/edit)
 
 Netværk: 2 inputs (x1 = 0.1, x2 = 0.9) → 2 skjulte neuroner → 1 output. Target d3 = 0.9, learning rate η = 0.25.
 

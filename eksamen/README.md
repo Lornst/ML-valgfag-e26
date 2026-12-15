@@ -48,7 +48,7 @@ Hold præsentationen på max 10 min. Censor kan stille et par spørgsmål underv
 
 **Jon synes:** kommentarer i koden er ikke godt, og slides skal have meget lidt tekst (gerne overskrifter).
 
-Kilde: [Exam guide](https://docs.google.com/document/d/1BZ-Z8JVhdNRf-54_v4UCw7e941kGtS4w1dqCYiTmyG4/edit) · Video: [Guide til at lave god aflevering](https://screenpal.com/watch/cZnq2JVdPr6)
+Kilde: [Exam guide](exam-guide.md) · Video: [Guide til at lave god aflevering](https://screenpal.com/watch/cZnq2JVdPr6)
 
 ## Projektidéer (fra lærerens side)
 
@@ -64,4 +64,4 @@ https://joneikholmkea.github.io/machine-learning/ har teknikker og datasæt til 
 ## Forberedelse
 
 - [ML-spørgsmål / quiz](https://mlq.web.app/)
-- [ML Opsummering](https://docs.google.com/document/d/1tCARRviqxV-EUrgJ1POgoat2RExmQldD5MhBeGJ4P8E/edit): emneliste, se [pensum.md](../pensum.md)
+- [ML Opsummering](../lektioner/13-recap/ml-opsummering.md): emneliste, se [pensum.md](../pensum.md)

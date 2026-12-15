@@ -9,10 +9,10 @@ Transfer learning · prætrænet model (ResNet, ConvNeXt) · frys lag (`layer.tr
 - Forbedret conv-model
 - [ResNet (Colab)](https://colab.research.google.com/drive/1pP_2zL1f0ZLWv7yCoLUy1CODisnnoL1C)
 - Øvelser på [lnn.flowclass.dk](http://lnn.flowclass.dk/)
-- [Kør Python lokalt](koer-yolo-lokalt.md) ([original](https://docs.google.com/document/d/1ATPvCGzCc8M_wt5JM7JJ-lRuciVQPJgoTxgrwT9kTL4/edit))
+- [Kør Python lokalt](koer-yolo-lokalt.md) ([original](koer-yolo-lokalt.md))
 
 ## Øvelse: grøntsagsscanner med ResNet
-[Original](https://docs.google.com/document/d/15eqDk3gq2yArOUoPHQ20oB4Ha5pF9lR4zaFY-HKCelU/edit)
+[Opgavetekst](opgave-groentsagsscanner-resnet.md)
 
 Case: selvbetjeningskasser kan ikke scanne frugt og grønt, så kunden skal selv finde varen i en menu.
 

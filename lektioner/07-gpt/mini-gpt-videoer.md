@@ -1,10 +1,10 @@
-# Mini GPT: Jons videoserie
+# Mini GPT
 
-Kilde: [Mini GPT](https://docs.google.com/document/d/1IlF1RmfBjOe58NUZHCOjye55Qxk3DIOCJC_l5wBpZMI/edit). Colab-notebooken fra videoerne er linket nederst i originaldokumentet.
+> Konverteret fra Google Docs. Se [originalen](https://docs.google.com/document/d/1IlF1RmfBjOe58NUZHCOjye55Qxk3DIOCJC_l5wBpZMI/edit).
 
 | # | Emne | Video |
 |---|---|---|
-| 1 | Import and prepare data | https://screenpal.com/watch/c06FDvVE68m |
+| 1 | Import and prepare data (+ imports) | https://screenpal.com/watch/c06FDvVE68m |
 | 2 | Tokenize data | https://screenpal.com/watch/c06FbbVEXfi |
 | 3 | Create batches | https://somup.com/c06r2vBdhJ |
 | 4 | Text to vector | https://somup.com/c06r2oBdhv |
@@ -22,3 +22,5 @@ Kilde: [Mini GPT](https://docs.google.com/document/d/1IlF1RmfBjOe58NUZHCOjye55Qx
 | 16 | TextGenerator › sample_from() | https://somup.com/c0XnDTgf8H |
 | 17 | TextGenerator › generate() | https://somup.com/c0Xn39ghtz |
 | 18 | fit() and predict | https://somup.com/c0Xe6Eg1h9 |
+
+Colab used in the videos above: link in the original.

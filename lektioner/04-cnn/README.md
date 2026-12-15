@@ -11,10 +11,10 @@ Convolution (filter/kernel) · max pooling · flatten · ImageDataGenerator (aug
 - [Max pooling](https://computersciencewiki.org/index.php/Max-pooling_/_Pooling)
 - [Google Sheet der forklarer CNN](https://docs.google.com/spreadsheets/d/1K9Lm6oY3HFH5Au3iw9zn8fB4spsG4AQ98XdS38TXwG0/edit)
 - [Colab med 2-digit CNN](https://colab.research.google.com/drive/1mJgsMc9CTbyRVWKD-wcGVtG9hwNUatiY)
-- CNN-delen af [DNN-guiden](../../guides/dnn-guide.md#cnn)
+- CNN-delen af [DNN-guiden](../../guides/dnn-guide.md#convolutional-neural-network-cnn)
 
 ## Øvelse: CNN med bogstaver
-[Original](https://docs.google.com/document/d/1OYNJpb_AC33w3tuSDH1J4sCapO_ksEylWedqHf7FOEQ/edit)
+[Opgavetekst](opgave-cnn-bogstaver.md)
 
 Videoer: [ImageDataGenerator](https://screenpal.com/watch/c0QUQ6V5oQ6) · [Convolution](https://screenpal.com/watch/c0QUQtV5olq) · [MaxPooling](https://screenpal.com/watch/c0QUQvV5olL) · [Deep Neural Network](https://screenpal.com/watch/c0QUQ8V5oDM) · [Predict](https://screenpal.com/watch/c0QU66V5oqc)
 

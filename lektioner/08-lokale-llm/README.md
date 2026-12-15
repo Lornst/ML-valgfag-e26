@@ -21,6 +21,23 @@ Antal parametre og modelstørrelse · kvantisering (4-bit; GGUF Q4_K_M på Windo
 5. **Skalér op:** sammenlign Qwen 3.5 0.8B, 4B og 9B på de 3 prompts. Hvornår betyder størrelse noget, og hvad koster det i tid og hardware?
 6. **Byg din egen AI-hjemmeside:** start serveren i LM Studio (`localhost:1234`, OpenAI-format), kald `/v1/chat/completions` fra Python, tilføj system prompt, parametre og historik, byg en lille side og del den med `ngrok http 1234`.
 
+## Opgaver
+
+### Opgave 1: de 3 prompts på Qwen 0.8B
+Kør de tre prompts (logik, kode, kreativitet) fra punkt 2 på den lille model. Notér hastighed, præcision og ræsonnement: hvor imponerer den, og hvor fejler den?
+
+### Opgave 2: sampling-parametre
+Stil det samme spørgsmål flere gange i LM Studio:
+- Lav vs. høj temperatur
+- Top-K = 1: hvad sker der?
+- Top-P = 0.5 vs. 0.99 på et kreativt spørgsmål
+
+### Opgave 3: sammenlign modelstørrelser
+Download Qwen 3.5 4B og 9B (4-bit), kør de 3 prompts på alle tre modeller og udfyld en tabel. Diskutér: hvor gør størrelsen en forskel, hvilken model passer til hvilken opgave, og hvad koster den store model i tid og hardware?
+
+### Opgave 4: byg en AI-drevet hjemmeside
+Start serveren i LM Studio (`localhost:1234`), kald `/v1/chat/completions` fra Python, tilføj system prompt, parametre og chathistorik, byg en lille hjemmeside med en use case, du selv vælger, og del den med `ngrok http 1234`.
+
 ## Ressourcer
 - [Jons video: kør LLM på lokal pc](https://go.screenpal.com/watch/c0X0IBVG9VW)
 - [Finetuning af LLM (Llama 3.1 8B, Medium)](https://medium.com/@rschaeffer23/how-to-fine-tune-llama-3-1-8b-instruct-bf0a84af7795)

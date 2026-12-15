@@ -8,11 +8,11 @@ Hele ML-pipelinen: hent data → ryd op → X/y → one-hot → skalering → tr
 ## Ressourcer
 - [DNN Simulator Basic (7 min)](https://screenpal.com/watch/cZnhlxVdII5)
 - [Jons video: Simulator → Python med NAND-gate (13 min)](https://www.youtube.com/watch?v=vg9j6pGJs3I)
-- [Jons guide til dybe neurale netværk](../../guides/dnn-guide.md) ([original](https://docs.google.com/document/d/1FNqbPIte9t2wwo3CRLtQHv8Gx9ihQNZ3VEHbY7YBWWs/edit))
+- [Jons guide til dybe neurale netværk](../../guides/dnn-guide.md) ([original](../../guides/dnn-guide.md))
 - Data: [csv-filer](https://github.com/joneikholmkea/machine-learning/tree/main/spring26/lektion2)
 
 ## Øvelse: DNN med data fra fil
-[Original](https://docs.google.com/document/d/1WprDzr0s8U5zhPn0LcIx8eGCoyIArnY5bZyp6EMUTZQ/edit)
+[Opgavetekst](opgave-dnn-data-fra-fil.md)
 
 Formål: praktisk erfaring med at forbehandle rigtige data og bygge og tune et netværk i Keras, dvs. hele pipelinen fra start til slut.
 

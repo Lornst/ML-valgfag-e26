@@ -17,7 +17,7 @@ Boosting (mange svage træer der retter hinandens fejl) · XGBoost · self-organ
 - [Simpel tegning af SOM (Wikipedia)](https://en.wikipedia.org/wiki/Self-organizing_map)
 - [AS-artikel 2: SOM (algobeans)](https://algobeans.com/2017/11/02/self-organizing-map/)
 - [Test denne kode: samarbejd om farver (Colab)](https://colab.research.google.com/drive/19Uc8syyp2HIBhWYht0Wyi3rusUnKyubj)
-- [Kreditkortansøgninger.csv](https://drive.google.com/file/d/1m-kUyibqkh2dtF-8wV05GPEFzO1hTcjH/view), bruges i SOM-afsnittet af [DNN-guiden](../../guides/dnn-guide.md#som) til at finde svindel
+- [Kreditkortansøgninger.csv](https://drive.google.com/file/d/1m-kUyibqkh2dtF-8wV05GPEFzO1hTcjH/view), bruges i SOM-afsnittet af [DNN-guiden](../../guides/dnn-guide.md#self-organizing-map-som-unsupervised-learning) til at finde svindel
 
 **K-means**
 - Demo: k-means-clustering
@@ -32,7 +32,7 @@ Boosting (mange svage træer der retter hinandens fejl) · XGBoost · self-organ
 ## Opgaver
 
 ### SOM-opgave
-[Original](https://docs.google.com/document/d/1jyx4DlPkU_1vwQXeZDaUNDf_LJgLXJUyJStV12Ji2p4/edit)
+[Opgavetekst](opgave-som.md)
 
 **Opgave 1: indkøbsmønstre.** Data: år, måned, dato, ugedag, kundenummer, vare (2–32 varer pr. kunde). Find grupperinger, både de normale og sjældenhederne. Det kan bruges til anbefalinger.
 - Data: [Groceriesdata.csv](https://github.com/joneikholmkea/machine-learning/blob/main/csv/Groceriesdata.csv) eller [Kaggle country data](https://www.kaggle.com/datasets/rohan0301/unsupervised-learning-on-country-data)
