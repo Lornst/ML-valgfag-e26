@@ -31,127 +31,26 @@ obligatoriske/           ← obligatorisk 1 og 2
 guides/                  ← Jons guides (DNN, Keras→webserver, ONNX→Java)
 lektioner/NN-emne/       ← én mappe pr. lektion: ressourcer + opgaver
 ```
-## Indholdsfortegnelse: lektioner
 
-### [1. Klassifikation og intro til DNN](lektioner/01-intro-dnn/README.md) (uge 35, 25/8)
-- **Emner:** AI vs. ML vs. deep learning · supervised/unsupervised · klassifikation vs. regression · neuron, vægt, bias, lag · forward propagation · logiske gates
-- **Materialer:** [What is Machine Learning (noter)](lektioner/01-intro-dnn/hvad-er-ml.md) · ML-oversigt og ML-stak (billeder) · video om logiske gates · DNN-simulator · LNN live-opgaver
-- **Opgaver:**
-  1. DNN-simulator: AND, OR, XOR
-  2. DNN-simulator: James McCaffrey (forudsig "Dem")
-  3. Python/Keras: AND, OR, XOR
-  4. Python/Keras: James McCaffrey → *aflevér screenshot*
-
-### [2. DNN i Python](lektioner/02-dnn-python/README.md) (uge 36, 1/9)
-- **Emner:** hele ML-pipelinen: data → dropna → X/y → one-hot → skalering → split → model → træn → evaluér → forudsig → gem
-- **Materialer:** DNN Simulator Basic (video) · Jons NAND-video · [DNN-guide](guides/dnn-guide.md) · CSV-filer · 10 trin-videoer
-- **Opgaver:**
-  1. Kunde bliver eller ej? → *aflevér screenshot på ITSLearning*
-  2. Ekstra: forudsig karakterer (Kaggle)
-  3. Ekstra: freestyle-datasæt
-
-### [3. Backpropagation og deploy](lektioner/03-backprop-deploy/README.md) (uge 37, 8/9)
-- **Emner:** backpropagation · gradient (δ) · learning rate · momentum · afledt sigmoid · ReLU · Flask-deploy
-- **Materialer:** [Backprop med ReLU (regneeksempel)](lektioner/03-backprop-deploy/backprop-relu.md) · XOR step-by-step · [Keras til webserver-guide](guides/keras-til-webserver.md) · XGBoost-demo
-- **Opgaver:**
-  1. Deploy en ML-model til en Flask-webserver → *aflevér screenshots på ITSLearning*
-
-### [4. CNN](lektioner/04-cnn/README.md) (uge 38, 15/9)
-- **Emner:** convolution/filter · max pooling · flatten · ImageDataGenerator · augmentation
-- **Materialer:** online CNN-visualisering · CNN-oversigt + MathWorks-video · max pooling · Google Sheet om CNN · Colab: 2-digit CNN · 5 videoer · [DNN-guide: CNN](guides/dnn-guide.md#cnn)
-- **Opgaver:**
-  1. Skeln mellem A og B (≥ 80 % accuracy)
-  2. Forudsig dit eget tegnede tal
-  3. Alle cifre 0–9
-  4. Kat vs. hund
-
-### [5. CNN med prætrænede modeller](lektioner/05-cnn-resnet/README.md) (uge 39, 22/9)
-- **Emner:** transfer learning · ResNet · ConvNeXt · `layer.trainable = False` · webcam-inferens med OpenCV
-- **Materialer:** ResNet-Colab · LNN-øvelser · [Kør YOLO/Python lokalt](lektioner/05-cnn-resnet/koer-yolo-lokalt.md) · videoguide (kat og hund)
-- **Opgaver:**
-  1. Grøntsagsscanner, 15 grøntsager (≥ 51 %, prætrænet model)
-  2. Kamera: live-forudsigelse lokalt
-
-### [6. YOLO](lektioner/06-yolo/README.md) (uge 40, 29/9)
-- **Emner:** object detection · bounding boxes · annotering · precision, recall, mAP50
-- **Materialer:** demo med YOLOv9 · ML-quiz · Roboflow-workflow
-- **Opgaver:**
-  1. ⭐ [Obligatorisk 1: træn YOLOv11](obligatoriske/obligatorisk-1-yolo.md), frist 13/10
-  2. Fælles datasæt i timen (droppet)
-
-### [7. RNN, embeddings, self-attention og GPT](lektioner/07-gpt/README.md) (uge 41, 6/10)
-- **Emner:** RNN/hidden state · LSTM/GRU · word embeddings (Word2Vec, CBOW, skip-gram) · self-attention (Q/K/V) · causal mask · transformer · nanoGPT · fine-tuning
-- **Materialer:** Word2Vec-blog · TF Embedding Projector · king/queen-demo · self-attention-sheet · [Mini GPT-videoer (18 stk.)](lektioner/07-gpt/mini-gpt-videoer.md) · forbedret nanoGPT (Colab) · NumPy-forklaring · lektionsprogram
-- **Opgaver:**
-  1. Simulationsværktøj: lær et ord på 7+ bogstaver
-  2. nanoGPT på ny tekst (loss < 4.0)
-  3. Finetune Llama 3.2 3B (3 dele)
-
-### [8. Lokale LLM'er (LM Studio)](lektioner/08-lokale-llm/README.md) (uge 43, 20/10)
-- **Emner:** modelstørrelse · kvantisering (GGUF/MLX) · temperature, top-k, top-p · hvorfor lokale LLM'er · OpenAI-kompatibelt API
-- **Materialer:** Jons video (LLM lokalt) · finetuning-artikel · GPT-finetuning (OneDrive) · ekstra: GPT-arkitektur, ordvektorer, CBOW-video, Jupyter-notebook · quiz
-- **Opgaver:**
-  1. Kør Qwen 0.8B med "de 3 prompts"
-  2. Eksperimentér med sampling-parametre
-  3. Sammenlign 0.8B, 4B og 9B
-  4. Byg en AI-drevet hjemmeside (+ ngrok)
-
-### [9. Beslutningstræer og ONNX](lektioner/09-trees-onnx/README.md) (uge 44, 27/10)
-- **Emner:** decision tree · ONNX · tf2onnx · ONNX Runtime i Java
-- **Materialer:** beslutningstræ-slides · Colab: AND + ONNX · ONNX getting started + video · Netron · bankkunder (Colab) · Spring-projekt · [ONNX i Java Spring-guide](guides/onnx-java-spring.md)
-- **Opgaver:**
-  1. LNN-opgaver med beslutningstræer
-  2. Keras → ONNX → Spring Boot
-  3. Ekstra: bankkunder til ONNX
-
-### [10. Boosting og unsupervised learning](lektioner/10-boosting-unsupervised/README.md) (uge 45, 3/11)
-- **Emner:** boosting/XGBoost · self-organizing maps · k-means · (reinforcement learning, valgfrit)
-- **Materialer:** boosting-slide · XGBoost-kode · SOM-tegninger + artikel · farve-Colab · kreditkortdata · Spotify-datasæt · cart-pole-videoer
-- **Opgaver:**
-  1. SOM: indkøbsmønstre
-  2. SOM: eget datasæt
-  3. Spotify: k-means på dine egne playlister
-
-### [11. RAG](lektioner/11-rag/README.md) (uge 46, 10/11)
-- **Emner:** retrieval + generation · lokal LLM + dokumentsøgning
-- **Materialer:** dagens kode + forrige kode (Colab) · RAG med LM Studio/AnythingLLM (video) · RAG-notebook
-- **Opgaver:**
-  1. Aflevér GitHub-link på ITSLearning
-- **Snak om eksamensformatet**
-
-### [12. Habit Arena](lektioner/12-habit-arena/README.md) (uge 47, 17/11)
-- **Emner:** baseline (middelværdi) · kovarians, std, Pearsons r · lineær forudsigelse · én neuron: vægtet sum, error, vægtopdatering, epoch, momentum
-- **Materialer:** slides · GitHub: habit-arena
-- **Opgaver:**
-  1. LNN trin 1–10 (mean → Pearson)
-  2. LNN trin 11–18 (neuron → momentum)
-  3. Kør arenaen og sammenlign modellerne
-
-### [13. Recap og eksamensprojekt](lektioner/13-recap/README.md) (uge 48–51)
-- **Emner:** repetition af hele pensum ([pensum.md](pensum.md))
-- **Materialer:** ML-quiz · ML Opsummering · grupper · [projektidéer](eksamen/README.md#projektidéer-fra-lærerens-side)
-- **Opgaver:**
-  1. ⭐ [Obligatorisk 2 / eksamensprojekt](eksamen/README.md#eksamensprojekt--obligatorisk-2), **18/12 kl. 12:00**
-- **Uge 51:** eksamensforberedelse
 ## Lektioner
 
-| # | Uge | Dato | Emne | Opgaver |
+| # | Uge / dato | Emne | Hvad lektionen indeholder | Opgaver |
 |---|---|---|---|---|
-| 1 | 35 | 25/8 | [Klassifikation, intro til DNN](lektioner/01-intro-dnn/README.md) | DNN-simulator + Python (AND/OR/XOR, McCaffrey) |
-| 2 | 36 | 1/9 | [DNN i Python](lektioner/02-dnn-python/README.md) | DNN med data fra CSV (kundefrafald) |
-| 3 | 37 | 8/9 | [Backpropagation + deploy](lektioner/03-backprop-deploy/README.md) | Model til Flask-webserver |
-| 4 | 38 | 15/9 | [CNN](lektioner/04-cnn/README.md) | CNN med bogstaver / cifre / kat-hund |
-| 5 | 39 | 22/9 | [CNN: prætrænede modeller](lektioner/05-cnn-resnet/README.md) | Grøntsagsscanner med ResNet |
-| 6 | 40 | 29/9 | [YOLO](lektioner/06-yolo/README.md) | **Obligatorisk 1** |
-| 7 | 41 | 6/10 | [RNN, embeddings, self-attention, nanoGPT](lektioner/07-gpt/README.md) | nanoGPT på ny tekst, finetune Llama |
-| – | 42 | – | Efterårsferie | |
-| 8 | 43 | 20/10 | [Lokale LLM'er (LM Studio)](lektioner/08-lokale-llm/README.md) | Sammenlign modeller, AI-hjemmeside |
-| 9 | 44 | 27/10 | [Beslutningstræer + ONNX](lektioner/09-trees-onnx/README.md) | Model fra Colab ind i Spring Boot |
-| 10 | 45 | 3/11 | [Boosting + unsupervised (SOM, k-means)](lektioner/10-boosting-unsupervised/README.md) | SOM-opgave, Spotify k-means |
-| 11 | 46 | 10/11 | [RAG](lektioner/11-rag/README.md) | GitHub-link på ITSLearning |
-| 12 | 47 | 17/11 | ["Personlig helper": Habit Arena](lektioner/12-habit-arena/README.md) | Mean, Pearson, én neuron |
-| 13 | 48 | 24/11 | [Recap + start på eksamensprojekt](lektioner/13-recap/README.md) | **Obligatorisk 2** |
-| – | 49–51 | 1/12–15/12 | Arbejde på eksamensprojekt, eksamensforberedelse | |
+| 1 | 35 · 25/8 | [Klassifikation, intro til DNN](lektioner/01-intro-dnn/README.md) | Hvad er ML (AI vs. ML vs. deep learning, supervised/unsupervised, klassifikation vs. regression). Neuroner, vægte, bias og lag. Forward propagation i DNN-simulatoren. Logiske gates som første klassifikationsproblem. | [Simulator: AND/OR/XOR](https://docs.google.com/document/d/1OHC7-XYqs3yjxj9DnBKqBofyBB_rS0QceL-lBRAbUo0/edit) · [Simulator: McCaffrey](https://docs.google.com/document/d/11tZXr-dXhXkSlXiX2LfWWFIvqmBsH2uFhkaZIOCXYOQ/edit) · [Keras: AND/OR/XOR](https://docs.google.com/document/d/1XitRJ-wDaC5sI0gtZExHJkipJ4LaiAyDkrXMR-poHvM/edit) · [Keras: McCaffrey](https://docs.google.com/document/d/1slBsqh6FAm2qxcQ-dB3sWr6ovz0Q1AjkumJyNrxN-8w/edit) (*aflevér screenshot*) |
+| 2 | 36 · 1/9 | [DNN i Python](lektioner/02-dnn-python/README.md) | Hele pipelinen i Keras på rigtige data: indlæs CSV, fjern manglende data, X/y, one-hot (`get_dummies`), `StandardScaler`, train/test-split, træn, evaluér, confusion matrix, forudsig, gem model. Jons DNN-guide og 10 trin-videoer. | [Kunde bliver eller ej?](https://docs.google.com/document/d/1WprDzr0s8U5zhPn0LcIx8eGCoyIArnY5bZyp6EMUTZQ/edit) (*aflevér*) · Ekstra: karakterforudsigelse, freestyle-datasæt (samme dokument) |
+| 3 | 37 · 8/9 | [Backpropagation + deploy](lektioner/03-backprop-deploy/README.md) | Backprop regnet i hånden med ReLU: error, lokale gradienter, ny vægt med learning rate og momentum. XOR step-by-step (hvorfor den afledte sigmoid er nødvendig). XGBoost-demo. Deploy af Keras-model til Flask i Ubuntu/Docker. | [Deploy en model til Flask-webserver](https://docs.google.com/document/d/12fji7mE2FjJ_A7g9PzXw4Axg0Vrnzdm7pvRsrZniKf0/edit) (*aflevér screenshots*) · [guide](guides/keras-til-webserver.md) |
+| 4 | 38 · 15/9 | [CNN](lektioner/04-cnn/README.md) | Convolution (filtre), max pooling, flatten, fully connected lag. Image augmentation med `ImageDataGenerator`. Visualisering online og i Google Sheet. Colab med 2-digit CNN. | [CNN med bogstaver](https://docs.google.com/document/d/1OYNJpb_AC33w3tuSDH1J4sCapO_ksEylWedqHf7FOEQ/edit): A vs. B (≥ 80 %) · eget tegnet tal · cifre 0–9 · kat vs. hund |
+| 5 | 39 · 22/9 | [CNN: prætrænede modeller](lektioner/05-cnn-resnet/README.md) | Transfer learning med ResNet (frys lag), ConvNeXt som stærkere alternativ. Kør Python/TensorFlow lokalt. Live-forudsigelse fra webcam med OpenCV. | [Grøntsagsscanner med ResNet](https://docs.google.com/document/d/15eqDk3gq2yArOUoPHQ20oB4Ha5pF9lR4zaFY-HKCelU/edit): 15 klasser (≥ 51 %) + kamera-forudsigelse lokalt |
+| 6 | 40 · 29/9 | [YOLO](lektioner/06-yolo/README.md) | Object detection med bounding boxes. Træning af YOLOv9/v11 på custom datasæt. Annotering i Roboflow. Metrikker: precision, recall, mAP50. ML-quiz. | ⭐ [**Obligatorisk 1**](https://docs.google.com/document/d/1jfw2QdF73hqPYgy4KclbCjXrxRNYflm6LTP4mfp0rFE/edit) (frist 13/10): P > 0.5, R > 0.3, mAP50 > 0.2 · [noter](obligatoriske/obligatorisk-1-yolo.md) |
+| 7 | 41 · 6/10 | [RNN, embeddings, self-attention, nanoGPT](lektioner/07-gpt/README.md) | RNN og hidden state, LSTM/GRU. Word embeddings: one-hot → dense, Word2Vec (CBOW, skip-gram), king − man + woman = queen. Self-attention (Q/K/V, softmax, causal mask). nanoGPT bygget i 8 blokke. Fine-tuning vs. træning fra bunden. | [Lektionsprogram med alle øvelser](https://joneikholm.dk/ML_spring26/Lektion7/program.html): lær et ord på 7+ bogstaver (pkt. 3) · nanoGPT på ny tekst, loss < 4 (pkt. 8) · finetune Llama 3.2 3B (pkt. 9) · [Mini GPT-videoer](lektioner/07-gpt/mini-gpt-videoer.md) |
+| – | 42 | Efterårsferie | | |
+| 8 | 43 · 20/10 | [Lokale LLM'er (LM Studio)](lektioner/08-lokale-llm/README.md) | Kør LLM'er lokalt (Qwen 0.8B/4B/9B), kvantisering (GGUF/MLX). Hvorfor lokalt: privatliv, GDPR, pris. Sampling: temperature, top-k, top-p. OpenAI-kompatibelt API, system prompt, chathistorik. Ekstra: GPT-arkitektur og word embeddings. | [Lektionsprogram med alle øvelser](https://joneikholm.dk/ml/Lektion8/program.html): de 3 prompts · sampling-parametre · sammenlign modelstørrelser · byg AI-hjemmeside (+ ngrok) · [quiz](https://joneikholm.dk/ML_spring26/Lektion8/quiz.html) |
+| 9 | 44 · 27/10 | [Beslutningstræer + ONNX](lektioner/09-trees-onnx/README.md) | Beslutningstræer (slides og LNN). Model transfer: Keras → ONNX med `tf2onnx`, inspicér i Netron, forudsig i Java Spring Boot med ONNX Runtime (OrtEnvironment → OrtSession → OnnxTensor → `run`). Bankkunde-eksempel. | [LNN-træopgaver](http://lnn.flowclass.dk/) · [AND-model i Spring Boot (video)](https://go.screenpal.com/watch/cZfbFEVsPV4) + [guide](guides/onnx-java-spring.md) · ekstra: [bankkunder til ONNX (video)](https://go.screenpal.com/watch/cZfb31VsPAY) |
+| 10 | 45 · 3/11 | [Boosting + unsupervised](lektioner/10-boosting-unsupervised/README.md) | Tree boosting og XGBoost på nyt datasæt. Unsupervised: self-organizing maps (MiniSom, distance map, find svindel i kreditkortdata) og k-means-clustering. Valgfrit: reinforcement learning (cart-pole, inverteret pendul). | [SOM-opgave](https://docs.google.com/document/d/1jyx4DlPkU_1vwQXeZDaUNDf_LJgLXJUyJStV12Ji2p4/edit): indkøbsmønstre + eget datasæt · [Spotify-øvelse med k-means](lektioner/10-boosting-unsupervised/README.md#spotify-øvelse) |
+| 11 | 46 · 10/11 | [RAG](lektioner/11-rag/README.md) | Retrieval Augmented Generation: hent relevante dokumenter og giv dem som kontekst til en LLM. Colab-kode samt LM Studio + AnythingLLM. Snak om eksamensformatet. | [RAG-notebook](https://colab.research.google.com/drive/1hPdjWl-DqKXVnSkp2JC2JKfm0WlDMOsf) → aflevér GitHub-link på ITSLearning |
+| 12 | 47 · 17/11 | ["Personlig helper": Habit Arena](lektioner/12-habit-arena/README.md) | Forudsig humør ud fra vaner med 3 modeller: middelværdi (baseline), Pearsons r (kovarians, std, regressionslinje) og én neuron (vægtet sum, bias, error, vægtopdatering, epochs, momentum). God repetition af eksamensspørgsmålene. | [LNN trin 1–18](http://lnn.flowclass.dk/) (se [slides](https://joneikholm.dk/ml/habit-arena.html)) · [kør arenaen](https://github.com/joneikholm/habit-arena) og sammenlign modeller |
+| 13 | 48 · 24/11 | [Recap + eksamensprojekt](lektioner/13-recap/README.md) | Repetition af alle emner (ML Opsummering), ML-quiz, gruppedannelse, krav til eksamensprojektet og projektidéer. | ⭐ [**Obligatorisk 2 = eksamensprojekt**](eksamen/README.md#eksamensprojekt--obligatorisk-2), 18/12 kl. 12:00 · [projektidéer](https://joneikholmkea.github.io/machine-learning/) |
+| – | 49–51 · 1/12–15/12 | Projektarbejde | Arbejde på eksamensprojekt med vejledning (EK/Teams). 15/12: eksamensforberedelse (format, formaliteter). | |
 
 ## Kilder
 
